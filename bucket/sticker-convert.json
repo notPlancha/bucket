@@ -1,12 +1,12 @@
 {
     "##": "Sticker-convert.",
-    "version": "2.22.0.3",
+    "version": "2.22.0.4",
     "description": "Convert (animated) stickers to/from WhatsApp, Telegram, Signal, Line, Kakao, Viber, iMessage.",
     "homepage": "https://github.com/laggykiller/sticker-convert",
     "license": "GPL-2.0-or-later",
     "notes": "",
-    "url": "https://github.com/laggykiller/sticker-convert/releases/download/v2.22.0.3/sticker-convert-windows-x86_64.zip",
-    "hash": "55a3e5aa4cbbb93aeac949becd8fa5386d422adfead690f489b7a300710325c8",
+    "url": "https://github.com/laggykiller/sticker-convert/releases/download/v2.22.0.4/sticker-convert-windows-x86_64.zip",
+    "hash": "4b10af903e246e2af690ae0e66a9b34726790eee463f300b01c4bceb103edb42",
     "innosetup": false,
     "bin": "sticker-convert.exe",
     "shortcuts": [
